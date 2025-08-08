@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css?family=Nunito:200,300,400,700" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+    integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Play&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="app.css">
+
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+    integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+    integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+    crossorigin="anonymous"></script>
+
+  <script>
+    $(function () {
+      $(document).scroll(function () {
+        var $nav = $("#mainNavbar");
+        $nav.toggleClass("scrolled", $(this).scrollTop() > $nav.height());
+      });
+    });
+  </script>
+
+  <title>Sobre</title>
+</head>
+
+<body>
+  <nav id="mainNavbar" class="navbar navbar-dark navbar-expand-md py-0 fixed-top">
+    <a href="index.html" class="navbar-brand">AÇÚCAR E CANELA</a>
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#navLinks" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navLinks">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a href="sobre.html" class="nav-link">SOBRE</a>
+        </li>
+        <li class="nav-item">
+          <a href="faleconosco.html" class="nav-link">FALE CONOSCO</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="sobre-nos" class="py-5">
+    <div class="container" id="about">
+      <div class="row">
+        <div class="col-lg-6">
+          <h1>Sobre Mim.</h1>
+          <img src="imgs/gabriel.png.lnk" width="200" height="200">
+          <p>Olá! Sou Gabriel Borges Pinheiro, um estudante do 4º período de Sistemas de Informação apaixonado por
+            tecnologia e esportes. Navegue pelo meu site e acompanhe minha jornada no mundo da tecnologia, onde
+            compartilho minha paixão por inovação, desenvolvimento de software e tudo o que envolve o universo digital.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-white text-center py-3">
+    <div class="footer">
+      <div class="row align-items-center justify-content-center">
+        <a href="#" class="social-icon"><i class="fa fa-facebook" style="margin-right: 15px;"></i></a>
+        <a href="https://instagram.com/gabriel.pinheiro14?igshid=MzMyNGUyNmU2YQ==" class="social-icon"><i
+            class="fa fa-instagram" style="margin-right: 15px;"></i></a>
+        <a href="#" class="social-icon"><i class="fa fa-youtube" style="margin-right: 15px;"></i></a>
+        <a href="#" class="social-icon"><i class="fa fa-twitter"></i></a>
+      </div>
+
+      <div class="row">
+        <ul>
+          <li><a href="index.html">Home</li>
+          <li><a href="faleconosco.html">Fale Conosco</li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="#">Termos e Condições</a></li>
+        </ul>
+      </div>
+
+      <div id="pgBottom" class="row justify-content-center">
+        Gabriel Copyright © 2023 Gabriel Pinheiro - All rights reserved || Designed By: Gabriel Borges Pinheiro
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
